@@ -1,0 +1,123 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "El buen taco";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Taqueria la familia</h1>
+    
+</div>
+
+<head>
+    
+    <title>Restaurante Mérida</title>
+   
+    <style>
+        header nav.navbar{
+            background-color:darkgray !important;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+
+        /* Estilos Generales */
+        body {
+            font-family: 'Arial', sans-serif; 
+            background-color: darkgrey; 
+            color: black;
+            margin: 0;
+            padding: 20px;
+            text-align: center; 
+        }
+
+        header {
+            background-color:darkgrey;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        iframe{
+            border-radius:5px;
+        }
+
+        /* Estilos del Menú Rápido */
+        .inicio_menu {
+            margin-top: 40px;
+            font-size: 2rem;
+            color: cornflowerblue; 
+        }
+
+        .menu {
+            display: flex; /* Herramienta clave para alinear */
+            justify-content: center; /* Centra los elementos horizontalmente */
+            flex-wrap: wrap; /* Permite que bajen si no caben en pantalla */
+            gap: 20px; 
+            margin-top: 20px;
+        }
+
+            /* Estilos a cada opcion del menu, con colores */
+            .menu article {
+                background-color: cornflowerblue; /*Colores de fondo*/
+                color: white; /*Color del texto*/
+                width: 250px; /*tamaño*/
+                padding: 20px;
+                border-radius: 1rem;
+                box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+                transition: transform 0.3s ease; /* Efecto suave al pasar el mouse */
+            }
+
+            /*Aplica pequeña animacion cuando pasas el cursor en el menu rapido*/
+            .menu article:hover { 
+                    transform: translateY(-5px); 
+                    background-color: cornflowerblue;
+            }
+        /*Agrega una pequeña linea de decoracion para las tarjetas del menu rapido*/
+        h3 {
+            margin-top: 0;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+    </style>
+    
+</head>
+<body>
+    <!--Empresa presentación-->
+    <header>
+        <h1>¿Quiénes somos?</h1>
+        <p>Somos una empresa restaurantera muy popular en Mérida, contamos con 5 sucursales en toda la ciudad.</p>
+    </header>
+
+<main>
+
+<hr />
+        <section class="local">
+            <h1>Local</h1>
+            <p>Nuestro local más popular se encuentra en Caucel</p>
+            <!--Esto es un iframe el iframe permite colocar la ubicacion de google maps-->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.84042569597!2d-89.71678822464554!3d20.999032780642864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f560b5776e74933%3A0xe090a599a803e595!2sTaquer%C3%ADa%20La%20Familia!5e0!3m2!1ses!2smx!4v1763763615110!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+<hr />
+        <h2 class="inicio_menu">Menú Rápido</h2>
+        <!--Menu rapido-->
+        <section class="menu">
+            <article class="tacos">
+                <h3>Orden de tacos</h3>
+                <p>Una orden de 4 tacos de cualquier carne</p>
+                <p style="font-weight: bold; font-size: 1.2rem;">$45</p>
+            </article>
+
+            <article class="tortas">
+                <h3>Tortas de pastor</h3>
+                <p>Una torta completa (solo pastor)</p>
+                <p style="font-weight: bold; font-size: 1.2rem;">$70</p>
+            </article>
+
+            <article class="jugos">
+                <h3>Jugos naturales</h3>
+                <p>Un vaso de jugo natural (rellenable)</p>
+                <p style="font-weight: bold; font-size: 1.2rem;">$50</p>
+            </article>
+        </section>
+    </main>
+</body>

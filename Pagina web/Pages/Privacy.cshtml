@@ -1,0 +1,112 @@
+﻿@page
+@model PrivacyModel
+@{
+    ViewData["Title"] = "Unete a la familia";
+}
+<!--Estilos para el formulario-->
+<style>
+
+    header nav.navbar {
+        background-color: darkgray !important;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    /*Aplicar color de fondo a la pagina*/
+    body{
+        background-color:darkgray;
+    }
+
+    /*Estilos de formulario*/
+    .formulario{
+        max-width:500px;
+        margin: 0 auto;
+        align-items:center;
+        display: flex; 
+        flex-direction: column;
+    }
+
+    h1{
+        text-align:center;
+        color:black;
+    }
+
+    h2{
+        text-align:center;
+        font-size:1.5rem;
+        margin-bottom:30px;
+    }
+
+    label {
+        display: block; 
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: black;
+        
+    }
+
+    input{
+        background-color: beige;
+        border-radius:5px;
+    }
+
+    /*Se le aplican estilos al boton*/
+    button {
+        align-items:center;
+        width: 25%;
+        padding: 10px;
+        background-color: cornflowerblue; 
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-top: 5px;
+    }
+</style>
+
+<body>
+    <h1>@ViewData["Title"]</h1>
+    <br />
+    <br />
+
+    <h2><strong>Listo para trabajar:</strong></h2>
+
+    <!--Esto es el Formulario-->
+    <form method="POST" action="" class="formulario">
+        <br />
+        <br />
+        <label>Nombres</label>
+        <input type="text" name="nombre" placeholder="Ingresa tu nombre" />
+        <br />
+        <br />
+        <label>Apellidos</label>
+        <input type="text" name="apellido" placeholder="Ingresa tus apellidos" />
+        <br />
+        <br />
+        <label>Telefono</label>
+        <input type="number" name="telefono" placeholder="Ingresa su telefono" />
+        <br />
+        <br />
+        <label>Correo</label>
+        <input type="email" name="correo" placeholder="Ingrese su email" />
+        <br />
+        <br />
+        <label>Direccion</label>
+        <input type="text" name="direccion" placeholder="Domicilio" />
+        <br />
+        <br />
+        <button type="submit">Registrate</button>
+    </form>
+
+    <form action="" id="formulario1">
+        <select name="id_genero">
+            @foreach (var gen in
+                        Model.ListaGenero)
+            {
+                <option value="@gen">@gen</option>
+            }
+        </select>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+</body>
